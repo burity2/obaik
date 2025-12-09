@@ -1,0 +1,82 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+body{
+    background-color:#2d5c56;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+input {
+    width: 38rem;
+    border-radius: 15px;
+    border: solid 2px #498f45;
+    padding-left: 0.6rem;
+    background-color: #e8f1a6;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+input:focus {
+    outline: none;
+}
+
+p{
+    font-size: 2rem;
+    color: #e8f1a6;
+}
+
+button{
+    border-radius: 5px;
+    border: solid 2px #498f45;
+    background-color: #e8f1a6;
+    font-family: monospace;
+    font-size: 1.2rem
+}
